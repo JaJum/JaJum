@@ -1,5 +1,5 @@
 <!-- 1. 顶部横幅：把自己的名字和方向填进 URL 参数；中文/空格要 URL 编码 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:1D4ED8&height=200&section=header&text=Jiajun%20Wang&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Agent%20Development%20%C2%B7%20AI%20Applications&descSize=18&descAlignY=58&animation=fadeIn" alt="banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,100:FF8FAB&height=200&section=header&text=Jiajun%20Wang&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Agent%20Development%20%C2%B7%20AI%20Applications&descSize=18&descAlignY=58&animation=fadeIn" alt="banner"/>
 
 <!-- 2. 打字机效果：每条 lines 用分号分隔 -->
 <p align="center">
