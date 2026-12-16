@@ -4,7 +4,7 @@
 <!-- 2. 打字机效果：每条 lines 用分号分隔 -->
 <p align="center">
   <a href="https://github.com/JaJum">
-    <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=24&pause=1800&color=1D4ED8&center=true&vCenter=true&width=560&lines=Building+AI+Agents;Exploring+LLM+Applications;Open+Source+Learner" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=24&pause=1800&color=1D4ED8&center=true&vCenter=true&width=560&lines=Building+AI+Agents;Exploring+LLM+Efficiency;Open+Source+Learner" alt="typing"/>
   </a>
 </p>
 
