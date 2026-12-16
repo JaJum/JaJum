@@ -20,13 +20,6 @@
 
 ---
 
-## 👋 About me
-
-嗨，我是 **王家骏（Jiajun Wang）**，中国计量大学计算机在读（大三）👋。
-
-
----
-
 ## 🛠️ Tech Stack
 
 <!-- 4. 技术栈图标：assets/tech-stack.svg（skillicons.dev 同款样式，每行 7 个；增删图标需重新生成该文件） -->
